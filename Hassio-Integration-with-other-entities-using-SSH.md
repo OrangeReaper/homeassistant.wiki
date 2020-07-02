@@ -5,9 +5,9 @@ Prerequisites: [SSH add on](https://github.com/home-assistant/hassio-addons/tree
 # Setup SSH
 from hassio (terminal) switch to the config directory, Generate a passphraseless SSH key and push it to entity (eg 192.168.1.185).
 
-`$ cd /config  `
-`$ mkdir .ssh`
-`$ ssh-keygen -t rsa -b 2048`
+`$ cd /config  `<br>
+`$ mkdir .ssh`<br>
+`$ ssh-keygen -t rsa -b 2048`<br>
 
 Response:
 
