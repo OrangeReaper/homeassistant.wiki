@@ -21,7 +21,7 @@ The key fingerprint is:
 ......    cut     ......
 </pre>
 
-= push key to entity =
+= Push Key to Entity =
 
 Next copy the files to ''/config/.ssh''
 
