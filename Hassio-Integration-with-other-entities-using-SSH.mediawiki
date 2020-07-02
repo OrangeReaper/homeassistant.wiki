@@ -37,7 +37,7 @@ Next Copy your keys to the target server(s); ie for 192.168.1.185:
   $ ssh-copy-id root@192.168.1.185
   root@192.168.1.185.local's password: 
 
-This command establishes trust between the server (192.168.1.185) and any entity connecting to the server, using these keys to authenticate.
+This command establishes trust between the server (192.168.1.185) and any SSH Client connecting to the server, using these keys to authenticate.
 
 '''Note:''' You may wish to use a different user (not root); in my case I wish root access to the device
 
