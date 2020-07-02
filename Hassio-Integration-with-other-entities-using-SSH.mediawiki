@@ -18,7 +18,7 @@ Enter same passphrase again:
 Your identification has been saved in /root/.ssh/id_rsa.
 Your public key has been saved in /root/.ssh/id_rsa.pub.
 The key fingerprint is:
-=== CUT ===
+......    cut     ......
 </pre>
 
 Next copy the files to ''/config/.ssh''
