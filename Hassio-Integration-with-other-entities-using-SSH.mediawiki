@@ -1,12 +1,13 @@
-cf: [Home Assistant Wake on Lan](https://www.home-assistant.io/components/wake_on_lan/)
+cf: [https://www.home-assistant.io/components/wake_on_lan/ Home Assistant Wake on Lan]
 
-Prerequisites: [SSH add on](https://github.com/home-assistant/hassio-addons/tree/master/ssh)
+Prerequisites: [https://github.com/home-assistant/hassio-addons/tree/master/ssh SSH add on]
 
 === Setup SSH ===
-fromm hassio (terminal) Generate a passphraseless SSH key and push it to Defiant.
+from hassio (terminal), change to the config directory, Generate a passphraseless SSH key and push it to Defiant.
 
-  config $ mkdir .ssh
-  config $ ssh-keygen -t rsa -b 2048
+  $ cd /config
+  $ mkdir .ssh
+  $ ssh-keygen -t rsa -b 2048
 
 Response:
 <pre>
@@ -17,35 +18,26 @@ Enter same passphrase again:
 Your identification has been saved in /root/.ssh/id_rsa.
 Your public key has been saved in /root/.ssh/id_rsa.pub.
 The key fingerprint is:
-SHA256:odzC5Ejh/Z5FHCCd+ZAzF3XjzT9JXmTAW1ykHYKuzWY root@core-ssh
-The key's randomart image is:
-+---[RSA 2048]----+
-|    . ...=oooo+=*|
-|   . o .O..o ooO+|
-|    o o .*+   o+=|
-|   . * + o..  + +|
-|    . * S =    +.|
-|       o + E    .|
-|        o o      |
-|                 |
-|                 |
-+----[SHA256]-----+
-
+=== CUT ===
 </pre>
 
 Next copy the files to ''/config/.ssh''
 
-  config $ cp /root/.ssh/* .ssh/
+  $ cp /root/.ssh/* .ssh/
 
-This ius what we end up with:
+This is what we end up with:
 
-  config $ ls .ssh
+  $ ls .ssh
   authorized_keys  id_rsa           id_rsa.pub       known_hosts8
 
-Next Copy your keys to the target server(s); ie for Defiant:
+Next Copy your keys to the target server(s); ie for 192.168.1.185:
 
   $ ssh-copy-id root@192.168.1.185
   root@192.168.1.185.local's password: 
+
+This command establishes trust between the server (192.168.1.185) and any entity connecting to the server, using these keys to authenticate.
+
+'''Note:''' You may wish to use a different user (not root); in my case I wish root access to the device
 
 Now try logging into the machine, with ssh like this
 
